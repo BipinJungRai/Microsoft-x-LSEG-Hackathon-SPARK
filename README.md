@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/banner.gif" alt="SPARK: Smart Portfolio Advisor for Retail Knowledge" width="100%"></p>
+
 # ⚡ SPARK: Smart Portfolio Advisor for Retail Knowledge
 
 > **Don't double down.** Your investments shouldn't bet on the same thing your paycheck does.
